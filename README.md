@@ -1,6 +1,6 @@
 # YouTube Music lyrics for Echo
 
-> **Status: UNSUPPORTED.** The provider needs context Echo cannot supply (a YouTube video id). The code is included for completeness and returns no candidates without that context.
+> **Status: WORKS WITH A VIDEO ID.** YouTube Music serves lyrics per video, so this extension needs a YouTube video id (the track id, or a `videoId` extra). Given one it returns the plain, unsynced lyric lines; without one it returns no candidates.
 
 An independently installable [Echo](https://github.com/brahmkshatriya/echo) lyrics extension.
 One provider per repository, built on Echo's official `LyricsClient` API.
